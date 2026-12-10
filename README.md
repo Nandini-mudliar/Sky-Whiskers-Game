@@ -12,6 +12,13 @@
     <img src="https://img.shields.io/badge/Web_Audio-Synthesized-4ECDC4?style=for-the-badge" alt="Web Audio" />
     <img src="https://img.shields.io/badge/Build-Single_HTML_File-3B82F6?style=for-the-badge&logo=html5&logoColor=white" alt="Single HTML File" />
   </p>
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/Nandini-mudliar/Sky-Whiskers-Game/refs/heads/main/Screenshot%202026-12-10%20103607.png"
+    alt="img"
+    width="100%"
+  />
+</p>
 
   <p>
     <a href="#-features">Features</a> •
